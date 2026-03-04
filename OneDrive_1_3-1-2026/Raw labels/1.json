@@ -1,0 +1,300 @@
+{
+  "version": "3.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          122.39336492890996,
+          41.10426540284358
+        ],
+        [
+          170.7345971563981,
+          41.10426540284358
+        ],
+        [
+          170.7345971563981,
+          89.44549763033174
+        ],
+        [
+          122.39336492890996,
+          89.44549763033174
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          184.95260663507108,
+          41.5781990521327
+        ],
+        [
+          229.02843601895734,
+          41.5781990521327
+        ],
+        [
+          229.02843601895734,
+          90.39336492890997
+        ],
+        [
+          184.95260663507108,
+          90.39336492890997
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          126.65876777251187,
+          105.55924170616112
+        ],
+        [
+          166.9431279620853,
+          105.55924170616112
+        ],
+        [
+          166.9431279620853,
+          148.2132701421801
+        ],
+        [
+          126.65876777251187,
+          148.2132701421801
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          187.3222748815166,
+          106.40284360189571
+        ],
+        [
+          228.45023696682463,
+          106.40284360189571
+        ],
+        [
+          228.45023696682463,
+          147.739336492891
+        ],
+        [
+          187.3222748815166,
+          147.739336492891
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          125.13270142180096,
+          167.90995260663507
+        ],
+        [
+          166.260663507109,
+          167.90995260663507
+        ],
+        [
+          166.260663507109,
+          209.24644549763036
+        ],
+        [
+          125.13270142180096,
+          209.24644549763036
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          185.69194312796208,
+          169.22748815165878
+        ],
+        [
+          226.81990521327012,
+          169.22748815165878
+        ],
+        [
+          226.81990521327012,
+          210.56398104265406
+        ],
+        [
+          185.69194312796208,
+          210.56398104265406
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          124.92417061611374,
+          230.26066350710897
+        ],
+        [
+          166.05213270142178,
+          230.26066350710897
+        ],
+        [
+          166.05213270142178,
+          271.59715639810423
+        ],
+        [
+          124.92417061611374,
+          271.59715639810423
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          186.43127962085308,
+          231.57819905213267
+        ],
+        [
+          227.55924170616112,
+          231.57819905213267
+        ],
+        [
+          227.55924170616112,
+          272.91469194312793
+        ],
+        [
+          186.43127962085308,
+          272.91469194312793
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          123.29383886255926,
+          290.24170616113736
+        ],
+        [
+          164.4218009478673,
+          290.24170616113736
+        ],
+        [
+          164.4218009478673,
+          331.57819905213256
+        ],
+        [
+          123.29383886255926,
+          331.57819905213256
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "pill",
+      "score": null,
+      "points": [
+        [
+          186.2227488151659,
+          291.08530805687195
+        ],
+        [
+          227.35071090047393,
+          291.08530805687195
+        ],
+        [
+          227.35071090047393,
+          332.42180094786715
+        ],
+        [
+          186.2227488151659,
+          332.42180094786715
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\Raw iages\\1.jpeg",
+  "imageData": null,
+  "imageHeight": 386,
+  "imageWidth": 750
+}
